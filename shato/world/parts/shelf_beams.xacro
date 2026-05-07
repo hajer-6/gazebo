@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="shelf_beams">
+  <xacro:property name="map_scale" value="1"/>
+
+  <!--Upper horizontal beam -->
+  <model name="Uhorizontal_beam">
+    <pose>${-0.335*map_scale} ${5.875*map_scale} ${0.5*map_scale} 0.0 0.0 0.0</pose>
+    <static>true</static>
+    <link name="Uhorizontal_link">
+      <collision name="Uhorizontal_collision">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.04*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="Uhorizontal_visual">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.04*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!--lower horizontial-->
+  <model name="Lhorizontial">
+    <pose>${-0.335*map_scale} ${5.875*map_scale} ${0.2*map_scale} 0.0 0.0 0.0</pose>
+    <static>true</static>
+    <link name="Lhorizontial_link">
+      <collision name="Lhorizontial_collision">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.04*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="Lhorizontial_visual">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.04*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!--lower horizontial2-->
+  <model name="Lhorizontial2">
+    <pose>${-0.355*map_scale} ${5.8*map_scale} ${0.05*map_scale} 0.0 0.0 0.0</pose>
+    <static>true</static>
+    <link name="Lhorizontial2_link">
+      <collision name="Lhorizontial2_collision">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.016*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="Lhorizontial2_visual">
+        <geometry>
+          <box>
+            <size>${0.8*map_scale} ${0.04*map_scale} ${0.016*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+
+  </xacro:macro>
+</robot>

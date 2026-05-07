@@ -1,0 +1,205 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="shelf_frames">
+  <xacro:property name="map_scale" value="1"/>
+
+  
+  <!-- right frame-->
+  <model name="Rframe">
+    <pose>${2.82*map_scale} ${-3.95*map_scale} ${1.43*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="R_link">
+      <collision name="R_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="R_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- left frame-->
+  <model name="Lframe">
+    <pose>${2.82*map_scale} ${-5.55*map_scale} ${1.43*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="L_link">
+      <collision name="L_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="L_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- top frame-->
+  <model name="Tframe">
+    <pose>${2.82*map_scale} ${-4.75*map_scale} ${2.23*map_scale} 1.5708 0 0</pose>
+    <static>true</static>
+    <link name="T_link">
+      <collision name="T_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="T_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- Middle frame-->
+  <model name="Mframe">
+    <pose>${2.82*map_scale} ${-4.42*map_scale} ${1.43*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="M_link">
+      <collision name="M_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="M_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- Middle frame2-->
+  <model name="Mframe2">
+    <pose>${2.82*map_scale} ${-4.96*map_scale} ${1.43*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="M_link2">
+      <collision name="M2_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="M2_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- Middle frame3-->
+  <model name="M3frame">
+    <pose>${2.82*map_scale} ${-4.75*map_scale} ${1.67*map_scale} 1.5708 0 0</pose>
+    <static>true</static>
+    <link name="M3_link">
+      <collision name="M3_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="M3_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- Middle frame4-->
+  <model name="M4frame">
+    <pose>${2.82*map_scale} ${-4.75*map_scale} ${1.13*map_scale} 1.5708 0 0</pose>
+    <static>true</static>
+    <link name="M4_link">
+      <collision name="M4_collision">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="M4_visual">
+        <geometry>
+          <box>
+            <size>${0.3*map_scale} ${0.02*map_scale} ${1.62*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7 0.9 1.0 1</ambient>
+          <diffuse>0.7 0.9 1.0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+
+  </xacro:macro>
+</robot>

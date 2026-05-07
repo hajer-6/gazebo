@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<robot name="r1_body" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.059268 0.13731 -0.19093" rpy="0 0 0"/>
+      <mass value="4.8139"/>
+      <inertia ixx="0.039208" ixy="-1.0361E-05" ixz="-6.8483E-07"
+               iyy="0.14983" iyz="7.2662E-07" izz="0.11527"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://shato/meshes/base.STL"/>
+      </geometry>
+      <material name="silver">
+        <color rgba="0.89804 0.91765 0.92941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://shato/meshes/base.STL"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Gazebo PBR material for base - Polished metal to show mesh details -->
+  <gazebo reference="base_link">
+    <visual>
+      <material>
+        <ambient>0.75 0.77 0.8 1</ambient>
+        <diffuse>0.88 0.9 0.92 1</diffuse>
+        <specular>1.0 1.0 1.0 1</specular>
+        <emissive>0.0 0.0 0.0 1</emissive>
+        <pbr>
+          <metal>
+            <metalness>0.85</metalness>
+            <roughness>0.2</roughness>
+          </metal>
+        </pbr>
+      </material>
+    </visual>
+  </gazebo>
+
+</robot>
+

@@ -1,0 +1,25 @@
+{
+  "keys": {
+    "UP_arrow": ["backward","left"],
+    "backward_arrow": ["backward"],
+    "left_arrow": ["left"],
+    "right_arrow": ["right"],
+    
+    "triangle": ["forward"],
+    "cross": ["backward"],
+    "square": ["left"],
+    "circle": ["right"],
+    
+    
+    "left_stick_Y": ["left"],
+    "left_stick_X": ["forward"],
+    "right_stick_X": [""],
+    "right_stick_Y": ["rotation"],
+
+    "L2": ["rotation"],
+    "R2": ["rotation"],
+
+    "L1_scale": [2],
+    "R1_scale": [3]
+  }
+}

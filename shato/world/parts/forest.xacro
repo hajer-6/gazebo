@@ -1,0 +1,311 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="forest">
+  <xacro:property name="map_scale" value="1"/>
+
+  <!--forest - 12 blocks -->
+
+  
+  <model name="forest_block_1_1">
+    <pose>${-1.2*map_scale} ${1.8*map_scale} ${0.2*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_1_1_link">
+      <collision name="block_1_1_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_1_1_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_1_2">
+    <pose>0.0 ${1.8*map_scale} ${0.1*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_1_2_link">
+      <collision name="block_1_2_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_1_2_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.161 0.322 0.063 1</ambient>
+          <diffuse>0.161 0.322 0.063 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_1_3">
+    <pose>${1.2*map_scale} ${1.8*map_scale} ${0.2*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_1_3_link">
+      <collision name="block_1_3_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_1_3_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_2_1">
+    <pose>${-1.2*map_scale} ${0.6*map_scale} ${0.1*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_2_1_link">
+      <collision name="block_2_1_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_2_1_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.161 0.322 0.063 1</ambient>
+          <diffuse>0.161 0.322 0.063 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_2_2">
+    <pose>0 ${0.6*map_scale} ${0.4*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_2_2_link">
+      <collision name="block_2_2_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_2_2_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_2_3">
+    <pose>${1.2*map_scale} ${0.6*map_scale} ${0.5*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_2_3_link">
+      <collision name="block_2_3_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.8*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_2_3_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.8*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.596 0.651 0.314 1</ambient>
+          <diffuse>0.596 0.651 0.314 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_3_1">
+    <pose>${-1.2*map_scale} ${-0.6*map_scale} ${0.2*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_3_1_link">
+      <collision name="block_3_1_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_3_1_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_3_2">
+    <pose>0.0 ${-0.6*map_scale} ${0.6*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_3_2_link">
+      <collision name="block_3_2_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.6*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_3_2_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.6*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.596 0.651 0.314 1</ambient>
+          <diffuse>0.596 0.651 0.314 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_3_3">
+    <pose>${1.2*map_scale} ${-0.6*map_scale} ${0.2*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_3_3_link">
+      <collision name="block_3_3_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_3_3_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_4_1">
+    <pose>${-1.2*map_scale} ${-1.8*map_scale} ${0.1*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_4_1_link">
+      <collision name="block_4_1_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_4_1_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.161 0.322 0.063 1</ambient>
+          <diffuse>0.161 0.322 0.063 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_4_2">
+    <pose>0.0 ${-1.8*map_scale} ${0.2*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_4_2_link">
+      <collision name="block_4_2_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_4_2_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.4*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.165 0.443 0.220 1</ambient>
+          <diffuse>0.165 0.443 0.220 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <model name="forest_block_4_3">
+    <pose>${1.2*map_scale} ${-1.8*map_scale} ${0.1*map_scale} 0 0 0</pose>
+    <static>true</static>
+    <link name="block_4_3_link">
+      <collision name="block_4_3_collision">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="block_4_3_visual">
+        <geometry>
+          <box>
+            <size>${1.2*map_scale} ${1.2*map_scale} ${0.2*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.161 0.322 0.063 1</ambient>
+          <diffuse>0.161 0.322 0.063 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+
+  </xacro:macro>
+</robot>

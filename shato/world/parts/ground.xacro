@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="ground">
+  <xacro:property name="map_scale" value="1"/>
+
+<!-- Safety ground plane inside fences -->
+  <model name="ground_plane">
+    <static>true</static>
+    <link name="ground_link">
+      <collision name="ground_collision">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${12.1*map_scale} 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="ground_visual">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${12.1*map_scale} 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.980392 0.862745 0.854902 1</ambient>
+          <diffuse>0.980392 0.862745 0.854902 1</diffuse>
+          <specular>0.05 0.05 0.05 1</specular>
+          <emissive>0.0 0.0 0.0 1</emissive>
+        </material>
+      </visual>
+    </link>
+      <pose>0 0 -0.01 0 0 0</pose>
+  </model>
+
+  </xacro:macro>
+</robot>

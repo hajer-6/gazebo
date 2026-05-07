@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="r1 base">
+  <link
+    name="base">
+    <inertial>
+      <origin
+        xyz="0.059268 0.13731 -0.19093"
+        rpy="0 0 0" />
+      <mass
+        value="4.8139" />
+      <inertia
+        ixx="0.039208"
+        ixy="-1.0361E-05"
+        ixz="-6.8483E-07"
+        iyy="0.14983"
+        iyz="7.2662E-07"
+        izz="0.11527" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/base.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/base.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="wheel 1">
+    <inertial>
+      <origin
+        xyz="4.08874215263033E-07 -3.4235911720859E-07 -0.051050859345234"
+        rpy="0 0 0" />
+      <mass
+        value="0.447912232809564" />
+      <inertia
+        ixx="0.000192103017356042"
+        ixy="7.60931224396375E-09"
+        ixz="-6.3861473937581E-10"
+        iyy="0.000192127400230417"
+        iyz="5.41754151027715E-10"
+        izz="0.00026501868684942" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="w1"
+    type="continuous">
+    <origin
+      xyz="0.41591 0.54458 0.11923"
+      rpy="-1.5708 0.097314 -3.1416" />
+    <parent
+      link="base" />
+    <child
+      link="wheel 1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="wheel 2">
+    <inertial>
+      <origin
+        xyz="-0.0265787679014193 0.0127378618626464 0.00705166649022937"
+        rpy="0 0 0" />
+      <mass
+        value="0.718487822393056" />
+      <inertia
+        ixx="0.000500920591505499"
+        ixy="2.11268293835901E-07"
+        ixz="2.90049427030691E-07"
+        iyy="0.000327203310867243"
+        iyz="1.80053640036083E-07"
+        izz="0.000327292107483261" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="w2"
+    type="continuous">
+    <origin
+      xyz="0.4164 -0.19146 0.13346"
+      rpy="-2.0944 0 1.5708" />
+    <parent
+      link="base" />
+    <child
+      link="wheel 2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="wheel 3 ">
+    <inertial>
+      <origin
+        xyz="4.80785456474786E-07 2.3073035249066E-07 0.00694914065473062"
+        rpy="0 0 0" />
+      <mass
+        value="0.447912232809564" />
+      <inertia
+        ixx="0.000192117501758995"
+        ixy="-1.41871445755764E-08"
+        ixz="-7.57470415379855E-10"
+        iyy="0.000192112915827428"
+        iyz="-3.5749787456358E-10"
+        izz="0.000265018686849393" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 3 .STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 3 .STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="w3"
+    type="continuous">
+    <origin
+      xyz="-0.24409 0.60258 0.11923"
+      rpy="1.5708 1.0472 0" />
+    <parent
+      link="base" />
+    <child
+      link="wheel 3 " />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="wheel 4">
+    <inertial>
+      <origin
+        xyz="-0.0265787680230424 0.000262258247602315 0.0145566256676975"
+        rpy="0 0 0" />
+      <mass
+        value="0.718487822395119" />
+      <inertia
+        ixx="0.000500920591494422"
+        ixy="-1.46178656814039E-07"
+        ixz="3.29301115218889E-07"
+        iyy="0.00032713854863158"
+        iyz="-1.24506187840288E-07"
+        izz="0.000327356869730005" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://shato/meshes/wheel 4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="w4"
+    type="continuous">
+    <origin
+      xyz="-0.23153 -0.19146 0.12593"
+      rpy="-2.0944 0 1.5708" />
+    <parent
+      link="base" />
+    <child
+      link="wheel 4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>

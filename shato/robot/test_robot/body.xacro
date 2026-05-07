@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot name="test_body" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <xacro:property name="body_length" value="0.4"/>
+  <xacro:property name="body_width" value="0.3"/>
+  <xacro:property name="body_height" value="0.1"/>
+  <xacro:property name="body_mass" value="5.0"/>
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="${body_length} ${body_width} ${body_height}"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 ${body_height/2}"/>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="${body_length} ${body_width} ${body_height}"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 ${body_height/2}"/>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 ${body_height/2}" rpy="0 0 0"/>
+      <mass value="${body_mass}"/>
+      <inertia 
+        ixx="${body_mass*(body_width*body_width + body_height*body_height)/12}" 
+        ixy="0.0" ixz="0.0" 
+        iyy="${body_mass*(body_length*body_length + body_height*body_height)/12}" 
+        iyz="0.0" 
+        izz="${body_mass*(body_length*body_length + body_width*body_width)/12}"/>
+    </inertial>
+  </link>
+
+</robot>
+

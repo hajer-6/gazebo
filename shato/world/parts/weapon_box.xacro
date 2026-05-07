@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="weapon_box">
+  <xacro:property name="map_scale" value="1"/>
+
+  
+  <!--box that collects weapons-->
+  <model name="weapon_box">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <box>
+          <size>${1.2*map_scale} ${0.3*map_scale} ${0.5*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <box>
+          <size>${1.2*map_scale} ${0.3*map_scale} ${0.5*map_scale}</size>
+            <!-- match visual size -->
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  <pose>${2.83*map_scale} ${5.35*map_scale} ${0.25*map_scale} 0 0 1.578</pose>
+  </model>
+
+
+  </xacro:macro>
+</robot>

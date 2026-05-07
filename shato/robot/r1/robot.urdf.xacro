@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<robot name="r1_robot" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- Include components -->
+  <xacro:include filename="body.xacro"/>
+  <xacro:include filename="wheel.xacro"/>
+  <xacro:include filename="lidar.xacro"/>
+  <xacro:include filename="camera.xacro"/>
+  <xacro:include filename="imu.xacro"/>
+
+  <!-- Wheel 1 (front left) -->
+  <xacro:r1_wheel 
+    name="wheel_1" 
+    mesh_file="wheel 1.STL"
+    xyz="0.41591 0.54458 0.12" 
+    rpy="-1.5708 0.097314 -3.1416"
+    mass="0.718"
+    ixx="0.000192" iyy="0.000192" izz="0.000265"
+    axis="0 0 -1"/>
+
+  <!-- Wheel 2 (front right) -->
+  <xacro:r1_wheel 
+    name="wheel_2" 
+    mesh_file="wheel 2.STL"
+    xyz="0.4164 -0.19146 0.12" 
+    rpy="-2.0944 0 1.5708"
+    mass="0.718"
+    ixx="0.000501" iyy="0.000327" izz="0.000327"
+    axis="1 0 0"
+    mesh_offset="0.0266 -0.0127 0"/>
+
+  <!-- Wheel 3 (back left) -->
+  <xacro:r1_wheel 
+    name="wheel_3" 
+    mesh_file="wheel 3 .STL"
+    xyz="-0.24409 0.60258 0.12" 
+    rpy="1.5708 1.0472 0"
+    mass="0.718"
+    ixx="0.000192" iyy="0.000192" izz="0.000265"
+    axis="0 0 -1"/>
+
+  <!-- Wheel 4 (back right) -->
+  <xacro:r1_wheel 
+    name="wheel_4" 
+    mesh_file="wheel 4.STL"
+    xyz="-0.23153 -0.19146 0.12" 
+    rpy="-2.0944 0 1.5708"
+    mass="0.718"
+    ixx="0.000501" iyy="0.000327" izz="0.000327"
+    axis="1 0 0"
+    mesh_offset="0.0266 0 0"/>
+
+  <!-- Gazebo Plugins -->
+  <gazebo>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+
+    <!-- Joint State Publisher for RViz -->
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+    </plugin>
+
+    <plugin filename="gz-sim-mecanum-drive-system" name="gz::sim::systems::MecanumDrive">
+      <front_left_joint>wheel_1_joint</front_left_joint>
+      <front_right_joint>wheel_2_joint</front_right_joint>
+      <back_left_joint>wheel_3_joint</back_left_joint>
+      <back_right_joint>wheel_4_joint</back_right_joint>
+      <wheel_separation>0.7</wheel_separation>
+      <wheelbase>0.66</wheelbase>
+      <wheel_radius>0.076</wheel_radius>
+      <topic>/cmd_vel</topic>
+      <child_frame_id>base_link</child_frame_id>
+    </plugin>
+  </gazebo>
+
+</robot>
+

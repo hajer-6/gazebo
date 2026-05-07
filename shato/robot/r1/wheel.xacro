@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<robot name="r1_wheel" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <xacro:macro name="r1_wheel" params="name mesh_file xyz rpy mass ixx iyy izz axis:='0 0 1' mesh_offset:='0 0 0'">
+    <link name="${name}">
+      <inertial>
+        <origin xyz="${mesh_offset}" rpy="0 0 0"/>
+        <mass value="${mass}"/>
+        <inertia ixx="${ixx}" ixy="0" ixz="0" iyy="${iyy}" iyz="0" izz="${izz}"/>
+      </inertial>
+      <visual>
+        <origin xyz="${mesh_offset}" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://shato/meshes/${mesh_file}"/>
+        </geometry>
+        <material name="wheel_gray">
+          <color rgba="0.79 0.82 0.93 1"/>
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="${mesh_offset}" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://shato/meshes/${mesh_file}"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <joint name="${name}_joint" type="continuous">
+      <parent link="base_link"/>
+      <child link="${name}"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <axis xyz="${axis}"/>
+      <limit effort="100.0" velocity="100.0"/>
+    </joint>
+
+    <!-- Gazebo material and contact properties for wheel -->
+    <gazebo reference="${name}">
+      <visual>
+        <material>
+          <ambient>0.4 0.42 0.45 1</ambient>
+          <diffuse>0.6 0.62 0.65 1</diffuse>
+          <specular>0.9 0.9 0.92 1</specular>
+          <emissive>0.0 0.0 0.0 1</emissive>
+          <pbr>
+            <metal>
+              <metalness>0.7</metalness>
+              <roughness>0.25</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <!-- Non‑zero friction so MecanumDrive can generate traction -->
+      <mu>1.0</mu>
+      <mu2>1.0</mu2>
+      <kp>1000000.0</kp>
+      <kd>100.0</kd>
+      <minDepth>0.001</minDepth>
+      <maxVel>1.0</maxVel>
+    </gazebo>
+  </xacro:macro>
+
+</robot>
+

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<sdf version="1.7" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <world name="map_demo">
+    <gravity>0 0 -9.8</gravity>
+    
+    <!-- Include all world component macros -->
+    <xacro:include filename="parts/ground.xacro"/>
+    <xacro:include filename="parts/fences.xacro"/>
+    <xacro:include filename="parts/forest.xacro"/>
+    <xacro:include filename="parts/weapon_box.xacro"/>
+    <xacro:include filename="parts/zones.xacro"/>
+    <xacro:include filename="parts/weapons.xacro"/>
+    <xacro:include filename="parts/arenas.xacro"/>
+    <xacro:include filename="parts/ramp.xacro"/>
+    <xacro:include filename="parts/acrylic_wall.xacro"/>
+    <xacro:include filename="parts/shelf_base.xacro"/>
+    <xacro:include filename="parts/shelf_frames.xacro"/>
+    <xacro:include filename="parts/shelf_supporters.xacro"/>
+    <xacro:include filename="parts/shelf_legs.xacro"/>
+    <xacro:include filename="parts/shelf_beams.xacro"/>
+    <xacro:include filename="parts/colored_boxes.xacro"/>
+    
+    <!-- Call all macros to instantiate the models -->
+    <xacro:ground/>
+    <xacro:fences/>
+    <xacro:forest/>
+    <xacro:weapon_box/>
+    <xacro:zones/>
+    <xacro:weapons/>
+    <xacro:arenas/>
+    <xacro:ramp/>
+    <xacro:acrylic_wall/>
+    <xacro:shelf_base/>
+    <xacro:shelf_frames/>
+    <xacro:shelf_supporters/>
+    <xacro:shelf_legs/>
+    <xacro:shelf_beams/>
+    <xacro:colored_boxes/>
+    
+  </world>
+</sdf>

@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="weapons">
+  <xacro:property name="map_scale" value="1"/>
+
+  
+  <!-- weapon_1 -->
+  <model name="cylinder_model_1">
+    <static>true</static>
+    <link name="my_link_1">
+      <pose>0 ${5.8*map_scale} ${0.4*map_scale} 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!--weapon_2-->
+  <model name="cylinder_model_2">
+    <static>true</static>
+    <link name="my_link_2">
+      <pose>${0.08*map_scale} ${5.8*map_scale} ${0.4*map_scale} 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+  
+  <!-- weapon_3-->
+  <model name="cylinder_model_3">
+    <static>true</static>
+    <link name="my_link_3">
+      <pose>${-0.08*map_scale} ${5.8*map_scale} ${0.4*map_scale}  0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <cylinder>
+            <radius>${0.02*map_scale}</radius>
+            <length>${1*map_scale}</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+
+  </xacro:macro>
+</robot>

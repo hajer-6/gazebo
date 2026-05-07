@@ -1,0 +1,179 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="fences">
+  <xacro:property name="map_scale" value="1"/>
+
+  
+  <!--right fence-->
+  <model name="right_fence">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${12.1*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${12.1*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+      <pose> ${3*map_scale} 0.0 ${0.05*map_scale} 0.0 0.0 1.5708 </pose>
+  </model>
+  
+  <!--left fence-->
+  <model name="left_fence">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${12.1*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${12.1*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+      <pose>${-3*map_scale} 0 ${0.05*map_scale} 0 0 1.5708</pose>
+  </model>
+  
+  <!--north fence-->
+  <model name="north_fence">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+      <pose>0 ${6.05*map_scale} ${0.05*map_scale} 0 0 0</pose>
+  </model>
+  
+  <!--south fence-->
+  <model name="south_fence">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${6*map_scale} ${0.05*map_scale} ${0.1*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+      <pose>0 ${-6.05*map_scale} ${0.05*map_scale} 0 0 0</pose>
+  </model>
+  
+  
+  
+  <!--Segment 3: Reaching arena 1 height-->
+  <model name="sloped_fence_3">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>${0.1666666667*map_scale} ${0.05*map_scale} ${0.225*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>${0.1666666667*map_scale} ${0.05*map_scale} ${0.225*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+    <pose>${-3*map_scale} ${-4.78*map_scale} ${0.0375*map_scale} 0 0 1.5708</pose>
+  </model>
+  
+  <!--High left fence from ramp start to retry zone end-->
+  <model name="high_left_fence_ramp_retry">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>${1.745*map_scale} ${0.05*map_scale} ${0.6*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>${1.745*map_scale} ${0.05*map_scale} ${0.6*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.33 0.16 0.09 1</ambient>
+          <diffuse>0.65 0.32 0.17 1</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+    </link>
+    <pose>${-3*map_scale} ${-5.1525*map_scale} ${0.1041666667*map_scale} 0 0 1.5708</pose>
+  </model>
+
+
+  </xacro:macro>
+</robot>

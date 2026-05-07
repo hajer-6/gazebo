@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="arenas">
+  <xacro:property name="map_scale" value="1"/>
+
+  <!-- arena1-->
+  <model name="areana_1">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${4.5*map_scale} ${2.5*map_scale} ${0.45*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${4.5*map_scale} ${2.5*map_scale} ${0.45*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.996 0.729 0.639 1</ambient>
+          <diffuse>0.996 0.729 0.639 1</diffuse>
+        </material>
+      </visual>
+    </link>
+      <pose>${0.725*map_scale} ${-4.78*map_scale} 0 0 0 0</pose>
+  </model>
+  
+  <!--arena2-->
+  <model name="areana_2">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+              <size>${1.5*map_scale} ${1*map_scale} ${0.45*map_scale}</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+              <size>${1.5*map_scale} ${1*map_scale} ${0.45*map_scale}</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.996 0.729 0.639 1</ambient>
+          <diffuse>0.996 0.729 0.639 1</diffuse>
+        </material>
+      </visual>
+    </link>
+      <pose>${-2.22*map_scale} ${-5.525*map_scale} 0 0 0 0</pose>
+  </model>
+
+
+  </xacro:macro>
+</robot>

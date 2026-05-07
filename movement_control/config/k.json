@@ -1,0 +1,25 @@
+{
+
+"linear_speed":1,
+"angular_speed":1,
+"rotation":1,
+"height":1,
+"keys":{
+    "forward": "w",
+    "backward": "s",
+    "left": "a",
+    "right": "d",
+    "stop": "t",
+    "right rotation":"e",
+    "left rotation":"q",
+    "exit": "esc",
+    "increase velocity":"p",
+    "decrease velocity":"m",
+    "jump":"j"
+
+}
+
+
+
+
+}
