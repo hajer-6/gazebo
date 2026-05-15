@@ -15,6 +15,7 @@ This project simulates the Robocon 2026 competition map using Gazebo, featuring 
 - Gazebo (harmonic)
 - ROS2-Gazebo bridge packages
 - Required ROS2 dependencies for the shato package
+<img width="410" height="230" alt="image" src="https://github.com/user-attachments/assets/9256a0c9-6aa7-4df5-a2a4-1b9e4cef6cd5" />
 
 ## Installation
 
